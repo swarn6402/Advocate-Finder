@@ -44,7 +44,6 @@ Implemented:
 
 Pending:
 
-- Robust parser tests with saved HTML/PDF fixtures.
 - Better handling for scanned PDFs or irregular tables.
 - Database/API integration.
 - Full 37-district verification.
@@ -90,6 +89,7 @@ requirements.txt         Python dependencies.
 CONTEXT.md               Persistent product/data-layer context.
 AGENTS.md                Instructions for future coding agents.
 docs/LEGACY_README.md    Original README preserved verbatim.
+tests/                   Offline pytest suite with representative parser fixtures.
 ```
 
 Generated files are written under `output/` and logs under `logs/`; both are ignored by git.
@@ -154,7 +154,19 @@ output/cases.json
 
 ## Tests And Checks
 
-There is no dedicated test suite yet. Run the compile check:
+Run the offline parser/data-quality baseline tests:
+
+```bash
+pytest
+```
+
+If the `pytest` script is not on PATH in your local Python install, use:
+
+```bash
+python -m pytest
+```
+
+Run the compile check:
 
 ```bash
 python -m compileall .
