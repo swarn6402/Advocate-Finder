@@ -63,7 +63,7 @@ district discovery
 -> CSV/JSON output
 ```
 
-Planned but not implemented: richer validation, parser fixtures, incremental updates, database integration, API integration, and verification workflows.
+Planned but not implemented: richer validation, incremental updates, database integration, API integration, and verification workflows.
 
 ## 7. Data Model
 
@@ -109,10 +109,11 @@ python main.py --pipeline advocates --district-set all
 
 ## 10. Known Limitations
 
-- The repository had no automated tests when this context was written.
+- The repository has an offline pytest baseline under `tests/` using representative local HTML/PDF fixtures.
 - Existing generated output and logs are local artifacts and are ignored by git.
 - Some district advocate documents are forms, panel lists, or bar association lists rather than full CIS advocate lists.
 - PDF text extraction can be imperfect, especially with wrapped names or irregular tables.
+- `pypdf` is pinned to `6.14.2` because real pilot fixtures showed `4.3.1` produced materially worse/no parseable text for current source PDFs.
 - Scanned PDFs without a text layer are not handled.
 - No CAPTCHA-protected workflows are used.
 
