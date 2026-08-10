@@ -89,6 +89,7 @@ requirements.txt         Python dependencies.
 CONTEXT.md               Persistent product/data-layer context.
 AGENTS.md                Instructions for future coding agents.
 docs/LEGACY_README.md    Original README preserved verbatim.
+docs/PROGRESS.md         Shareable project progress record and data schema.
 tests/                   Offline pytest suite with representative parser fixtures.
 ```
 
@@ -99,7 +100,7 @@ Generated files are written under `output/` and logs under `logs/`; both are ign
 Use Python 3.10 or later.
 
 ```bash
-cd "D:\Ecourts scraper\Bihar eCourts Public Judicial Document Scraper"
+cd "D:\Ecourts scraper"
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
