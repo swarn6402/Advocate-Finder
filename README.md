@@ -4,11 +4,11 @@ This repository builds the Bihar advocate data layer for Advocate Finder.
 
 ## Current Objective
 
-Build a working pilot dataset from official eCourts / District Court advocate data for 7-8 prominent Bihar districts. The pilot is a configurable subset of the eventual 37-district pipeline, not a separate implementation.
+Build a working pilot dataset from official eCourts / District Court advocate data for 7-8 prominent Bihar districts. The pilot is a configurable subset of the eventual 38-district pipeline, not a separate implementation.
 
 ## Long-Term Objective
 
-Extend the same pipeline to all 37 Bihar districts and the advocates working in those districts.
+Extend the same pipeline to all 38 Bihar districts and the advocates working in those districts.
 
 ## Current Data Source
 
@@ -29,7 +29,7 @@ The known high-value document title is `List of Advocate registered in Case Info
 
 Pilot scope: configured in `config.py` as `PILOT_DISTRICTS`.
 
-Long-term scope: all 37 configured Bihar districts in `DISTRICTS`.
+Long-term scope: all 38 Bihar districts. The current `DISTRICTS` mapping should be checked for the remaining district before the all-district rollout.
 
 Implemented:
 
@@ -46,7 +46,7 @@ Pending:
 
 - Better handling for scanned PDFs or irregular tables.
 - Database/API integration.
-- Full 37-district verification.
+- Full 38-district verification.
 
 ## Architecture
 
