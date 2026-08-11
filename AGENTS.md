@@ -15,9 +15,9 @@ This repository builds the Bihar advocate data layer for Advocate Finder.
 
 Current: 7-8 district pilot.
 
-Long-term: 37 Bihar districts.
+Long-term: 38 Bihar districts.
 
-The pilot must use the same architecture intended for the 37-district system.
+The pilot must use the same architecture intended for the 38-district system.
 
 ## Engineering Principles
 
