@@ -1,10 +1,18 @@
 # Advocate Finder Bihar Data Pipeline - Progress Record
 
-Last updated: 2026-08-10
+Last updated: 2026-08-11
+
+## Change Log
+
+| Date | Change | Notes |
+| --- | --- | --- |
+| 2026-08-11 | Corrected Bihar long-term district count in current docs from 37 to 38. | Current `config.py` still contains 37 district URLs and needs the remaining district verified before all-district rollout. |
+| 2026-08-10 | Added parser/data-quality baseline tests. | Added offline fixtures, pinned `pypdf==6.14.2`, verified `9 passed / 0 failed`, and restored the 8-district pilot baseline. |
+| 2026-08-08 | Prepared repository for pilot collaboration. | Added advocate pilot pipeline, config-driven pilot district set, README/context/agent docs, PR template, and legacy README preservation. |
 
 ## Summary
 
-The repository is pilot-ready for the Bihar advocate data pipeline. It uses official eCourts / Bihar District Court sources and currently supports an 8-district advocate-list pilot using the same configurable architecture intended for the 37-district rollout.
+The repository is pilot-ready for the Bihar advocate data pipeline. It uses official eCourts / Bihar District Court sources and currently supports an 8-district advocate-list pilot using the same configurable architecture intended for the 38-district rollout.
 
 ## Current Scope
 
@@ -19,7 +27,7 @@ Pilot districts:
 - Saran
 - East Champaran
 
-Long-term scope: all 37 Bihar districts already listed in `config.py`.
+Long-term scope: all 38 Bihar districts. The current `config.py` mapping contains 37 district URLs and should be checked for the remaining district before the all-district rollout.
 
 ## Source Strategy
 
