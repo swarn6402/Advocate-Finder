@@ -12,7 +12,7 @@ The data layer is responsible for source discovery, document acquisition, extrac
 
 Immediate: 7-8 prominent Bihar districts for the first working product dataset.
 
-Long-term: all 37 Bihar districts configured in `config.py`.
+Long-term: all 38 Bihar districts. The current `config.py` district mapping should be checked for the remaining district before the all-district rollout.
 
 ## 4. Source Strategy
 
@@ -33,7 +33,7 @@ Do not assume every district has identical documents or formatting. The implemen
 
 ## 5. Important Architectural Decision
 
-The pilot is not a separate scraper. It is a configurable subset of the future 37-district pipeline.
+The pilot is not a separate scraper. It is a configurable subset of the future 38-district pipeline.
 
 District selection is configuration/data-driven through `DISTRICT_SETS` and `PILOT_DISTRICTS` in `config.py`.
 
@@ -119,6 +119,6 @@ python main.py --pipeline advocates --district-set all
 
 ## 11. Future Work
 
-Potential future work may include all 37 districts, better data quality validation, incremental updates, database integration, API integration, additional advocate attributes from legitimate sources, and verification workflows.
+Potential future work may include all 38 districts, better data quality validation, incremental updates, database integration, API integration, additional advocate attributes from legitimate sources, and verification workflows.
 
 Do not implement these merely because they appear in this section.
